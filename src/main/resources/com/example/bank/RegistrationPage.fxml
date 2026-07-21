@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="600.0" style="-fx-background-color: linear-gradient(to bottom, #1a1a2e, #16213e);" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bank.Registration">
+    <children>
+        <AnchorPane layoutX="50.0" layoutY="30.0" prefHeight="640.0" prefWidth="500.0" style="-fx-background-color: rgba(255,255,255,0.1); -fx-background-radius: 20; -fx-border-radius: 20; -fx-border-color: rgba(255,255,255,0.3);">
+            <children>
+                <Label fx:id="lblRegistration" layoutX="150.0" layoutY="20.0" text="ثبت نام کاربر جدید" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="22.0" />
+                    </font>
+                </Label>
+
+                <Label layoutX="160.0" layoutY="55.0" text="اطلاعات خود را وارد کنید" textFill="LIGHTGRAY">
+                    <font>
+                        <Font name="System" size="12.0" />
+                    </font>
+                </Label>
+
+                <AnchorPane layoutX="30.0" layoutY="80.0" prefHeight="2.0" prefWidth="440.0" style="-fx-background-color: rgba(255,255,255,0.3);" />
+
+                <Label layoutX="40.0" layoutY="100.0" text="نام" textFill="WHITE">
+                    <font><Font name="System Bold" size="13.0" /></font>
+                </Label>
+                <TextField fx:id="txtFirstname" layoutX="40.0" layoutY="120.0" prefHeight="35.0" prefWidth="200.0" promptText="نام خود را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                <Label layoutX="260.0" layoutY="100.0" text="نام خانوادگی" textFill="WHITE">
+                    <font><Font name="System Bold" size="13.0" /></font>
+                </Label>
+                <TextField fx:id="txtLastname" layoutX="260.0" layoutY="120.0" prefHeight="35.0" prefWidth="200.0" promptText="نام خانوادگی خود را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                <Label layoutX="40.0" layoutY="175.0" text="کد ملی" textFill="WHITE">
+                    <font><Font name="System Bold" size="13.0" /></font>
+                </Label>
+                <TextField fx:id="txtID" layoutX="40.0" layoutY="195.0" prefHeight="35.0" prefWidth="200.0" promptText="کد ملی خود را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                <Label layoutX="260.0" layoutY="175.0" text="شماره تلفن" textFill="WHITE">
+                    <font><Font name="System Bold" size="13.0" /></font>
+                </Label>
+                <TextField fx:id="txtPhonenumber" layoutX="260.0" layoutY="195.0" prefHeight="35.0" prefWidth="200.0" promptText="شماره تلفن خود را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                <Label layoutX="40.0" layoutY="250.0" text="رمز عبور" textFill="WHITE">
+                    <font><Font name="System Bold" size="13.0" /></font>
+                </Label>
+                <PasswordField fx:id="txtPassword" layoutX="40.0" layoutY="270.0" prefHeight="35.0" prefWidth="200.0" promptText="رمز عبور خود را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                <Label layoutX="260.0" layoutY="250.0" text="تکرار رمز عبور" textFill="WHITE">
+                    <font><Font name="System Bold" size="13.0" /></font>
+                </Label>
+                <PasswordField fx:id="txtConfirmPassword" layoutX="260.0" layoutY="270.0" prefHeight="35.0" prefWidth="200.0" promptText="رمز عبور را مجدد وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                <Label layoutX="40.0" layoutY="325.0" text="موجودی اولیه" textFill="WHITE">
+                    <font><Font name="System Bold" size="13.0" /></font>
+                </Label>
+                <TextField fx:id="txtInitialAmount" layoutX="40.0" layoutY="345.0" prefHeight="35.0" prefWidth="200.0" promptText="موجودی اولیه خود را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                <AnchorPane layoutX="30.0" layoutY="410.0" prefHeight="2.0" prefWidth="440.0" style="-fx-background-color: rgba(255,255,255,0.3);" />
+
+                <Button fx:id="btnDone" layoutX="90.0" layoutY="435.0" onAction="#pressBtnDone" prefHeight="40.0" prefWidth="150.0" style="-fx-background-color: #00b4d8; -fx-background-radius: 8; -fx-cursor: hand;" text="ثبت نام" textFill="WHITE">
+                    <font><Font name="System Bold" size="14.0" /></font>
+                </Button>
+
+                <Button fx:id="btnCancel" layoutX="260.0" layoutY="435.0" onAction="#pressBtnCancel" prefHeight="40.0" prefWidth="150.0" style="-fx-background-color: #dc3545; -fx-background-radius: 8; -fx-cursor: hand;" text="بازگشت" textFill="WHITE">
+                    <font><Font name="System Bold" size="14.0" /></font>
+                </Button>
+
+                <Label fx:id="lblVerify" layoutX="150.0" layoutY="495.0" textFill="#00b4d8">
+                    <font><Font name="System" size="12.0" /></font>
+                </Label>
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>

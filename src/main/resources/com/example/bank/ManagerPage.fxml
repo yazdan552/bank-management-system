@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="700.0" style="-fx-background-color: linear-gradient(to bottom, #1a1a2e, #16213e);" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bank.ManagerPage">
+    <children>
+        <Label layoutX="250.0" layoutY="20.0" text="پنل مدیریت" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="24.0" />
+            </font>
+        </Label>
+
+        <Button fx:id="btnExit" layoutX="620.0" layoutY="15.0" onAction="#pressBtnExit" prefHeight="35.0" prefWidth="60.0" style="-fx-background-color: #dc3545; -fx-background-radius: 8; -fx-cursor: hand;" text="خروج" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+
+        <Button fx:id="btnClientInfo" layoutX="50.0" layoutY="70.0" onAction="#pressBtnClientInfo" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: #00b4d8; -fx-background-radius: 8; -fx-cursor: hand;" text="📋 اطلاعات همه مشتریان" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+
+        <Button fx:id="btnAllTransactions" layoutX="370.0" layoutY="70.0" onAction="#pressBtnAllTransactions" prefHeight="40.0" prefWidth="280.0" style="-fx-background-color: #20c997; -fx-background-radius: 8; -fx-cursor: hand;" text="📊 همه تراکنش‌ها" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+
+        <ListView fx:id="LVClientInfo" layoutX="50.0" layoutY="130.0" prefHeight="420.0" prefWidth="600.0" style="-fx-background-color: #2c2c3e; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" visible="false" />
+
+        <ListView fx:id="LVAllTransactions" layoutX="50.0" layoutY="130.0" prefHeight="420.0" prefWidth="600.0" style="-fx-background-color: #2c2c3e; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" visible="false" />
+    </children>
+</AnchorPane>

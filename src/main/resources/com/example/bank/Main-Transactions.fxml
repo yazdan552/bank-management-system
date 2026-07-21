@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="550.0" prefWidth="750.0" style="-fx-background-color: linear-gradient(to bottom, #1a1a2e, #16213e);" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bank.Transactions">
+    <children>
+        <Label layoutX="30.0" layoutY="20.0" text="شماره حساب:" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="16.0" />
+            </font>
+        </Label>
+        <Label fx:id="lblAccountNum" layoutX="140.0" layoutY="20.0" prefHeight="25.0" prefWidth="250.0" text="" textFill="#00b4d8">
+            <font>
+                <Font name="System Bold" size="16.0" />
+            </font>
+        </Label>
+
+        <Button fx:id="btnExit" layoutX="680.0" layoutY="15.0" onAction="#pressBtnExit" prefHeight="35.0" prefWidth="60.0" style="-fx-background-color: #dc3545; -fx-background-radius: 8; -fx-cursor: hand;" text="خروج" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+
+        <TabPane layoutX="20.0" layoutY="60.0" prefHeight="470.0" prefWidth="710.0" tabClosingPolicy="UNAVAILABLE" style="-fx-background-color: transparent;">
+            <tabs>
+                <Tab text="واریز">
+                    <content>
+                        <AnchorPane style="-fx-background-color: rgba(255,255,255,0.05); -fx-background-radius: 10;">
+                            <children>
+                                <Label layoutX="30.0" layoutY="30.0" text="مبلغ واریز:" textFill="WHITE">
+                                    <font><Font name="System Bold" size="14.0" /></font>
+                                </Label>
+                                <TextField fx:id="txtDepositAmount" layoutX="30.0" layoutY="60.0" prefHeight="35.0" prefWidth="250.0" promptText="مبلغ را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                                <Button fx:id="btnDeposit" layoutX="300.0" layoutY="60.0" onAction="#pressBtnDeposit" prefHeight="35.0" prefWidth="100.0" style="-fx-background-color: #00b4d8; -fx-background-radius: 8; -fx-cursor: hand;" text="واریز" textFill="WHITE">
+                                    <font><Font name="System Bold" size="13.0" /></font>
+                                </Button>
+
+                                <Label fx:id="lblDepositResult" layoutX="30.0" layoutY="120.0" textFill="#00b4d8">
+                                    <font><Font name="System" size="12.0" /></font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+                    </content>
+                </Tab>
+
+                <Tab text="برداشت">
+                    <content>
+                        <AnchorPane style="-fx-background-color: rgba(255,255,255,0.05); -fx-background-radius: 10;">
+                            <children>
+                                <Label layoutX="30.0" layoutY="30.0" text="مبلغ برداشت:" textFill="WHITE">
+                                    <font><Font name="System Bold" size="14.0" /></font>
+                                </Label>
+                                <TextField fx:id="txtWithdrawAmount" layoutX="30.0" layoutY="60.0" prefHeight="35.0" prefWidth="250.0" promptText="مبلغ را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                                <Button fx:id="btnWithdraw" layoutX="300.0" layoutY="60.0" onAction="#pressBtnWithdraw" prefHeight="35.0" prefWidth="100.0" style="-fx-background-color: #ffc107; -fx-background-radius: 8; -fx-cursor: hand;" text="برداشت" textFill="#1a1a2e">
+                                    <font><Font name="System Bold" size="13.0" /></font>
+                                </Button>
+
+                                <Label fx:id="lblWithdrawResult" layoutX="30.0" layoutY="120.0" textFill="#ffc107">
+                                    <font><Font name="System" size="12.0" /></font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+                    </content>
+                </Tab>
+
+                <Tab text="انتقال وجه">
+                    <content>
+                        <AnchorPane style="-fx-background-color: rgba(255,255,255,0.05); -fx-background-radius: 10;">
+                            <children>
+                                <Label layoutX="30.0" layoutY="20.0" text="شماره حساب مقصد:" textFill="WHITE">
+                                    <font><Font name="System Bold" size="13.0" /></font>
+                                </Label>
+                                <TextField fx:id="txtDesAccNum" layoutX="30.0" layoutY="45.0" prefHeight="35.0" prefWidth="250.0" promptText="شماره حساب مقصد را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                                <Label layoutX="30.0" layoutY="100.0" text="مبلغ انتقال:" textFill="WHITE">
+                                    <font><Font name="System Bold" size="13.0" /></font>
+                                </Label>
+                                <TextField fx:id="txtTransferAmount" layoutX="30.0" layoutY="125.0" prefHeight="35.0" prefWidth="250.0" promptText="مبلغ را وارد کنید..." style="-fx-background-color: #2c2c3e; -fx-text-fill: white; -fx-prompt-text-fill: #888; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+
+                                <Button fx:id="btnTransfer" layoutX="30.0" layoutY="180.0" onAction="#pressBtnTransfer" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #20c997; -fx-background-radius: 8; -fx-cursor: hand;" text="انتقال" textFill="WHITE">
+                                    <font><Font name="System Bold" size="13.0" /></font>
+                                </Button>
+
+                                <Label fx:id="lblTransferResult" layoutX="170.0" layoutY="188.0" textFill="#20c997">
+                                    <font><Font name="System" size="12.0" /></font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+                    </content>
+                </Tab>
+
+                <Tab text="تراکنش‌ها">
+                    <content>
+                        <AnchorPane style="-fx-background-color: rgba(255,255,255,0.05); -fx-background-radius: 10;">
+                            <children>
+                                <Button fx:id="btnTransactions" layoutX="30.0" layoutY="20.0" onAction="#pressBtnTransactions" prefHeight="35.0" prefWidth="150.0" style="-fx-background-color: #6c757d; -fx-background-radius: 8; -fx-cursor: hand;" text="نمایش تراکنش‌ها" textFill="WHITE">
+                                    <font><Font name="System Bold" size="13.0" /></font>
+                                </Button>
+
+                                <ListView fx:id="LVTransactions" layoutX="30.0" layoutY="70.0" prefHeight="350.0" prefWidth="650.0" style="-fx-background-color: #2c2c3e; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #3a3a4e;" />
+                            </children>
+                        </AnchorPane>
+                    </content>
+                </Tab>
+            </tabs>
+        </TabPane>
+    </children>
+</AnchorPane>
